@@ -1,0 +1,46 @@
+# Written by Naoki because this template's scaffold shipped no .gitignore.
+# Adjust it — it is ordinary repository content from here on.
+
+# Dependencies
+node_modules/
+vendor/
+.pnpm-store/
+.yarn/
+bower_components/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Build output
+dist/
+build/
+out/
+target/
+.next/
+.nuxt/
+.expo/
+.gradle/
+*.class
+*.jar
+*.war
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs and caches
+*.log
+npm-debug.log*
+yarn-error.log*
+.cache/
+coverage/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
